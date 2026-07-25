@@ -2964,6 +2964,7 @@ impl CreatorKeysContract {
                 creator_id: creator,
                 old_recipient: current_recipient,
                 new_recipient,
+                updated_at_ledger: env.ledger().sequence(),
             },
         );
 
